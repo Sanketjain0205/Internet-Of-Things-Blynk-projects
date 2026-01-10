@@ -37,7 +37,7 @@ This project is designed for **students and beginners** who already know Arduino
 
 | ESP8266 Pin | Connection                      |
 | ----------- | ------------------------------- |
-| D2          | LED Anode (+) via 220Ω resistor |
+| D4          | LED Anode (+) via 220Ω resistor |
 | GND         | LED Cathode (–)                 |
 | USB         | Power supply                    |
 
